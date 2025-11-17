@@ -1,0 +1,167 @@
+:root {
+    --primario:#2563EB; /* Azul */
+    --fondo:#ffffff;
+    --texto:#0f172a;
+    --card:#f1f5f9;
+}
+
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:var(--fondo);
+    color:var(--texto);
+    transition:0.3s;
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:16px 32px;
+    background:rgba(255,255,255,0.9);
+    position:sticky;
+    top:0;
+    z-index:1000;
+    border-bottom:1px solid #e2e8f0;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:700;
+}
+.logo span{ color:var(--primario); }
+
+.menu{
+    display:flex;
+    gap:16px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:var(--texto);
+    font-weight:500;
+    font-size:14px;
+}
+
+.tema-btn{
+    background:none;
+    border:none;
+    font-size:22px;
+    cursor:pointer;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:64px 20px;
+    background:linear-gradient(to bottom,#dbeafe,#eff6ff);
+}
+.perfil-grande{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    border:4px solid var(--primario);
+}
+.titulo-hero{
+    margin-top:16px;
+    font-size:28px;
+}
+.desc-hero{
+    color:#1e293b;
+}
+
+.btn-primario{
+    margin-top:16px;
+    background:var(--primario);
+    color:white;
+    padding:10px 24px;
+    border-radius:999px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* SECCIONES */
+.seccion{
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.titulo-seccion{
+    font-size:26px;
+    color:var(--primario);
+}
+
+/* TARJETAS */
+.card{
+    background:var(--card);
+    border-radius:16px;
+    padding:24px;
+    margin-bottom:24px;
+    box-shadow:0 2px 6px rgba(15,23,42,0.08);
+}
+
+/* CV GRID */
+.cv-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+/* EQUIPO */
+.miembro{
+    display:flex;
+    gap:20px;
+}
+.foto{
+    width:110px;
+    height:110px;
+    border-radius:14px;
+    object-fit:cover;
+}
+.rol{ font-weight:600; }
+
+/* TABLA */
+.tabla-resumen{
+    width:100%;
+    border-collapse:collapse;
+}
+.tabla-resumen th,
+.tabla-resumen td{
+    border:1px solid #cbd5e1;
+    padding:8px;
+}
+.tabla-resumen th{
+    background:#dbeafe;
+    font-weight:600;
+}
+
+/* FOOTER */
+.footer{
+    background:#0b1120;
+    color:#e5e7eb;
+    padding:40px 20px;
+    text-align:center;
+}
+.contacto-info{
+    max-width:700px;
+    margin:auto;
+    text-align:left;
+}
+.btn-social{
+    display:inline-block;
+    margin:5px;
+    padding:8px 16px;
+    background:var(--primario);
+    color:white;
+    border-radius:999px;
+    text-decoration:none;
+}
+
+/* RESPONSIVE */
+@media (max-width:768px){
+    .cv-grid{ grid-template-columns:1fr; }
+    .miembro{ flex-direction:column; }
+    .menu{ flex-wrap:wrap; justify-content:center; }
+}
